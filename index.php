@@ -1,5 +1,6 @@
-<?php require_once "./vistas/vista_superior.php" ?>
+<?php require_once('./vistas/vista_superior.php'); ?>
 
-index 
-
-<?php require_once "./vistas/vista_inferior.php" ?>
+    
+        <h1>Inicio</h1>
+       
+    <?php require_once('./vistas/vista_inferior.php'); ?>

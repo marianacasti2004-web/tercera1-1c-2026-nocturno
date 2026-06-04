@@ -1,0 +1,45 @@
+*{
+margin: 0;
+padding: 0;
+
+
+}
+
+menu{
+    height: 150px;
+     background-color: rgb(43, 43, 143);
+    display: flex;
+    flex-direction: row;
+}
+
+.menu-izquierda{
+    width: 25%;
+    background-color: rgb(182, 118, 118);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.menu-derecha {
+    width: 75%;
+    background-color: rgb(98, 136, 98);
+    display: flex;
+    flex-direction: row;
+    align-items: center;  
+    justify-content: right;  
+    padding-right: 50px;
+}
+
+.menu-derecha a {
+    text-decoration: none;
+    color: rgb(116, 9, 143);
+    font-size: 20px;
+    padding: 20px;
+}
+.menu-derecha a:hover {
+    color: rgb(255, 255, 255);
+    background-color: rgb(116, 9, 143);
+    border-radius: 5px;
+}
